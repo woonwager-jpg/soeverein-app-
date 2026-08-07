@@ -1,0 +1,2 @@
+cd soeverein-android-minimal
+./gradlew build
